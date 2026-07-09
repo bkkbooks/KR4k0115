@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR4k0115/v1
+canonical_location: https://kanripo.org/bkk/KR4k0115/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0115_000.yaml, hash: 'sha256:cf283c1e78f96525437b8bc2a4e729ba6f11d7ae4b243b70b801975736a9be5c'}
+  - {seq: 1, filename: KR4k0115_001.yaml, hash: 'sha256:c210f0344f2c90b21ce0f8c72dff6f4a97796f57fb93b5b51af349076256b01a'}
+  - {seq: 2, filename: KR4k0115_002.yaml, hash: 'sha256:d7402a9d427117158284bda402c574f528a41c5c4ca822eff50e9102efaae00a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0115_000.markers.yaml, hash: 'sha256:95a4127a487ffd9b55850d99883245b16905393fa7fca973771230128b72f801'}
+  - {seq: 1, role: markers, filename: assets/KR4k0115_001.markers.yaml, hash: 'sha256:49a929a8001cd7325d546093af06919b3a13d83e244ef2249e753cd2fa3ffa05'}
+  - {seq: 2, role: markers, filename: assets/KR4k0115_002.markers.yaml, hash: 'sha256:4314931fa311ff4446db8353957806421c52a8f99a408ea8331c22b2ffc775d6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0115_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 53621
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0115_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 2355
+  label: 第二十一回掉畫船夕陽奏簫鼓
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0115_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 22242
+  label: 第二十二回祝萬壽藍頂耀榮華
+  type: section
+  level: 1
+metadata:
+  title: 負曝閑談
+  identifiers:
+    krp: KR4k0115
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0115.xml
+  edition:
+    short: bkk
+hash: sha256:1220803c357b934999f16f4b738c298d725401154d0144c98da89fb027055b00
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
